@@ -1,0 +1,4 @@
+gecko_report/.env
+gecko_report/authorized_user.json
+gecko_report/client.json
+gecko_report/zalo_session/
